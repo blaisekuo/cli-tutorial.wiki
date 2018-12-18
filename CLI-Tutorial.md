@@ -54,7 +54,7 @@ Why use the command line at all?
 * xterm
 * secure shell (remote)
 
-## CLI varients
+## CLI variants
 
 The terminal program will run a scripting language such as Bash and provides the user a prompt, where commands can be typed in and executed. A scripting language is similar to something like C or Python, but oriented for operating system use.
 
