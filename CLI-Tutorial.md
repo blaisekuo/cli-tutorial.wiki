@@ -1,6 +1,6 @@
 ## Terminology
 
-CLI - command line interface
+CLI - command line interface, can also stand for command language interpreter
 
 Referred to as shell, terminal, bash, prompt
 
@@ -41,9 +41,27 @@ Why use the command line at all?
 * dig into your computer's state and resources
 * allows more dynamic use of your computing resources
 
-### one most computer to gain CLI access, use a terminal program
+### downsides:
+
+* running multiple sessions is limited in a true CLI shell
+* dependent on keyboard (not idea for tablet users)
+* learning curve is higher
+
+### on most computers, to gain CLI access, use a terminal program
 
 * terminal
 * term
 * xterm
-* 
+* secure shell (remote)
+
+## CLI varients
+
+The terminal program will run a scripting language such as Bash and provides the user a prompt, where commands can be typed in and executed. A scripting language is similar to something like C or Python, but oriented for operating system use.
+
+Other variants: sh, csh, tcsh. Windows has basic or vb.
+
+## Type some commands in the prompt and hit enter
+
+> hello
+
+> Blaise
