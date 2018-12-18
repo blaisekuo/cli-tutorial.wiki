@@ -10,4 +10,4 @@ Computer basics:
 
 When you turn on a computer, one of the first thing it loads is the kernel. It is the core, that connects to the actual hardware.
 
-![Kernel](https://github.com/blaisekuo/cli-tutorial/blob/master/kernel.jpg)
+![Kernel](https://github.com/blaisekuo/cli-tutorial/blob/master/kernel.jpg =250x250)
