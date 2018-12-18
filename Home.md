@@ -16,10 +16,14 @@ Surrounding the kernel is the shell. The shell is the interface to the outside w
 
 There are multiple types of shells.
 
-GUI
+GUI or Graphical User Interface
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/macosx102.png width = 400>
 
-CLI
+CLI or Command Line Interface
 
-VUI
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/linux.png width = 500>
+
+VUI or Voice User Interface
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/voice.png width = 500>
