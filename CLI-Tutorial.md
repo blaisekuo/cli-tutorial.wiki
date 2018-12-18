@@ -1,5 +1,3 @@
-# CLI tutorial
-
 ## Terminology
 
 CLI - command line interface
