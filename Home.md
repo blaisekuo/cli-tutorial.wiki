@@ -11,3 +11,15 @@ Computer basics:
 When you turn on a computer, one of the first thing it loads is the kernel. It is the core, that connects to the actual hardware.
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/kernel.jpg width=250>
+
+Surrounding the kernel is the shell. The shell is the interface to the outside world and provides a layer of protection to the kernel.
+
+There are multiple types of shells.
+
+GUI
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/macosx102.png width = 400>
+
+CLI
+
+VUI
