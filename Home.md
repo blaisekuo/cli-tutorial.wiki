@@ -29,3 +29,9 @@ Surrounding the kernel is the shell. The shell is the interface to the outside w
 ### VUI or Voice User Interface
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/voice.png width = 500>
+
+## The command line interface
+
+Why use the command line at all?
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/unleash.jpg width = 500>
