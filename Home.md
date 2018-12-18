@@ -1,12 +1,14 @@
-CLI tutorial
+# CLI tutorial
 
-Terminology
+## Terminology
 
 CLI - command line interface
 
 Referred to as shell, terminal, bash, prompt
 
-Computer basics:
+## Computer basics:
+
+### Kernels and Shells 
 
 When you turn on a computer, one of the first thing it loads is the kernel. It is the core, that connects to the actual hardware.
 
@@ -14,16 +16,16 @@ When you turn on a computer, one of the first thing it loads is the kernel. It i
 
 Surrounding the kernel is the shell. The shell is the interface to the outside world and provides a layer of protection to the kernel.
 
-There are multiple types of shells.
+## There are multiple types of shells.
 
-GUI or Graphical User Interface
+### GUI or Graphical User Interface
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/macosx102.png width = 400>
 
-CLI or Command Line Interface
+### CLI or Command Line Interface
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/linux.png width = 500>
 
-VUI or Voice User Interface
+### VUI or Voice User Interface
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/voice.png width = 500>
