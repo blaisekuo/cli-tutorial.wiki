@@ -33,3 +33,17 @@ Surrounding the kernel is the shell. The shell is the interface to the outside w
 Why use the command line at all?
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/unleash.jpg width = 500>
+
+* enables automation with scripts, called running a batch process
+* facilitate remote access
+* pipe data and commands between programs
+* monitor process and progress
+* dig into your computer's state and resources
+* allows more dynamic use of your computing resources
+
+### one most computer to gain CLI access, use a terminal program
+
+* terminal
+* term
+* xterm
+* 
