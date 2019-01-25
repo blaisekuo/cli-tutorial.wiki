@@ -91,13 +91,13 @@ You can also get an X windows environments from cygwin, i's like Xquartz on a Ma
 
 We'll use my cygwin and ssh to loginto another machine called astrolab to do the demo on a linux server.
 
-ssh blaise@astrolab
+`ssh blaise@astrolab`
 
 we get:
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/firstlogin.png width = 600>
 
-blaise@astrolab:~$
+`blaise@astrolab:~$`
 
 ~ is a special character for your home directory
 
@@ -108,20 +108,20 @@ and what directory you're in - ~
 
 type in: ~
 
-blaise@astrolab:~$ ~
--bash: /home/blaise: Is a directory
+`blaise@astrolab:~$ ~`
+`-bash: /home/blaise: Is a directory`
 
 We see that ~ is /home/blaise
 
 ### your first command
 
-ls
-ls ~
-ls /
+`ls`
+`ls ~`
+`ls /`
 
-blaise@astrolab:~$ ls /
-backup  etc             lib         mnt       root  sys  vmlinuz
-bin     home            lib64       opt       run   tmp  vmlinuz.old
-boot    initrd.img      lost+found  ownCloud  sbin  usr
-dev     initrd.img.old  media       proc      srv   var
+`blaise@astrolab:~$ ls /`
+`backup  etc             lib         mnt       root  sys  vmlinuz`
+`bin     home            lib64       opt       run   tmp  vmlinuz.old`
+`boot    initrd.img      lost+found  ownCloud  sbin  usr`
+`dev     initrd.img.old  media       proc      srv   var`
 
