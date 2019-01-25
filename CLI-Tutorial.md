@@ -70,13 +70,58 @@ https://learning.oreilly.com/accounts/login/
 These books in particular:
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/unixnut.jpg width = 150>
+
 https://learning.oreilly.com/library/view/unix-in-a/0596100299/
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/bash.jpg width = 150>
+
 https://learning.oreilly.com/library/view/bash-cookbook/0596526784/
 
-## Type some commands in the prompt and hit enter
+##Demo time
 
-> hello
+Start the terminal and/or a shell session on a remote machine.
 
-> Blaise
+My laptop has Windows 10, but to support some unix tools I like to use, I have Cygwin installed, which lets me use a bash shell and has ports of common unix/linux programs, like openssh.
+
+Get it here:
+
+https://www.cygwin.com/
+
+You can also get an X windows environments from cygwin, i's like Xquartz on a Mac. But it's not my first preference if I need an X session.
+
+We'll use my cygwin and ssh to loginto another machine called astrolab to do the demo on a linux server.
+
+ssh blaise@astrolab
+
+we get:
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/firstlogin.png width = 600>
+
+blaise@astrolab:~$
+
+~ is a special character for your home directory
+
+The line basically tells you:
+who you are - bliase
+what your computer you're on - astrolab
+and what directory you're in - ~
+
+type in: ~
+
+blaise@astrolab:~$ ~
+-bash: /home/blaise: Is a directory
+
+We see that ~ is /home/blaise
+
+### your first command
+
+ls
+ls ~
+ls /
+
+blaise@astrolab:~$ ls /
+backup  etc             lib         mnt       root  sys  vmlinuz
+bin     home            lib64       opt       run   tmp  vmlinuz.old
+boot    initrd.img      lost+found  ownCloud  sbin  usr
+dev     initrd.img.old  media       proc      srv   var
+
