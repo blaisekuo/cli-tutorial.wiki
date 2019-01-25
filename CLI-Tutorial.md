@@ -126,8 +126,7 @@ We see that ~ is /home/blaise
 `boot    initrd.img      lost+found  ownCloud  sbin  usr`\
 `dev     initrd.img.old  media       proc      srv   var`
 
->
-blaise@astrolab:~$ ls -1
+>blaise@astrolab:~$ ls -1
 Desktop
 Documents
 download
