@@ -115,16 +115,14 @@ We see that ~ is /home/blaise
 
 ### your first command
 
-`ls`
-
-`ls ~`
-
+`ls` \
+`ls ~` \
 `ls /`
 
 
-`blaise@astrolab:~$ ls /`
-`backup  etc             lib         mnt       root  sys  vmlinuz`
-`bin     home            lib64       opt       run   tmp  vmlinuz.old`
-`boot    initrd.img      lost+found  ownCloud  sbin  usr`
+`blaise@astrolab:~$ ls /`\
+`backup  etc             lib         mnt       root  sys  vmlinuz`\
+`bin     home            lib64       opt       run   tmp  vmlinuz.old`\
+`boot    initrd.img      lost+found  ownCloud  sbin  usr`\
 `dev     initrd.img.old  media       proc      srv   var`
 
