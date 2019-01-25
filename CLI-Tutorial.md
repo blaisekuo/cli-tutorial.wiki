@@ -116,8 +116,11 @@ We see that ~ is /home/blaise
 ### your first command
 
 `ls`
+
 `ls ~`
+
 `ls /`
+
 
 `blaise@astrolab:~$ ls /`
 `backup  etc             lib         mnt       root  sys  vmlinuz`
