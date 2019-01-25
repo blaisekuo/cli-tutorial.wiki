@@ -56,9 +56,24 @@ Why use the command line at all?
 
 ## CLI variants
 
-The terminal program will run a scripting language such as Bash and provides the user a prompt, where commands can be typed in and executed. A scripting language is similar to something like C or Python, but oriented for operating system use.
+The terminal program will run a scripting language such as **Bash **and provides the user a prompt, where commands can be typed in and executed. A scripting language is similar to something like C or Python, but oriented for operating system use.
 
-Other variants: sh, csh, tcsh. Windows has basic or vb.
+Other variants: sh, csh, tcsh. Windows has basic, visual basic, and powershell.
+
+
+## Some references
+
+As MQ students we have access to Safari Online, which has the O'Reillly in a nutshell books, good references for the stuff we'll cover here.
+
+https://learning.oreilly.com/accounts/login/
+
+These books in particular:
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/unixnut.jpg width = 300>
+https://learning.oreilly.com/library/view/unix-in-a/0596100299/
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/bash.jpg width = 300>
+https://learning.oreilly.com/library/view/bash-cookbook/0596526784/
 
 ## Type some commands in the prompt and hit enter
 
