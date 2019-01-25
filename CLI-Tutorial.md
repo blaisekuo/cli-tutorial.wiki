@@ -120,24 +120,24 @@ We see that ~ is /home/blaise
 `ls /`
 
 
->`blaise@astrolab:~$ ls -1`
-`Desktop`
-`Documents`
-`download`
-`Downloads`
-`gems`
-`history.txt`
-`koinani`
-`mosquitto-repo.gpg.key`
-`Music`
-`ownCloud`
-`Pictures`
-`pisetup`
-`pisetup.tar.gz`
-`Public`
-`raimeister.github.io`
-`Release.key`
-`Systemic.tar`
-`Templates`
-`Videos`
+>`blaise@astrolab:~$ ls -1`\
+`Desktop`\
+`Documents`\
+`download`\
+`Downloads`\
+`gems`\
+`history.txt`\
+`koinani`\
+`mosquitto-repo.gpg.key`\
+`Music`\
+`ownCloud`\
+`Pictures`\
+`pisetup`\
+`pisetup.tar.gz`\
+`Public`\
+`raimeister.github.io`\
+`Release.key`\
+`Systemic.tar`\
+`Templates`\
+`Videos`\
 
