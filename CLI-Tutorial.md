@@ -108,42 +108,36 @@ and what directory you're in - ~
 
 type in: ~
 
-`blaise@astrolab:~$ ~` \
+>`blaise@astrolab:~$ ~` \
 `-bash: /home/blaise: Is a directory`
 
 We see that ~ is /home/blaise
 
 ### your first command
 
-`ls` \
+>`ls` \
 `ls ~` \
 `ls /`
 
->
-`blaise@astrolab:~$ ls /`\
-`backup  etc             lib         mnt       root  sys  vmlinuz`\
-`bin     home            lib64       opt       run   tmp  vmlinuz.old`\
-`boot    initrd.img      lost+found  ownCloud  sbin  usr`\
-`dev     initrd.img.old  media       proc      srv   var`
 
->blaise@astrolab:~$ ls -1
-Desktop
-Documents
-download
-Downloads
-gems
-history.txt
-koinani
-mosquitto-repo.gpg.key
-Music
-ownCloud
-Pictures
-pisetup
-pisetup.tar.gz
-Public
-raimeister.github.io
-Release.key
-Systemic.tar
-Templates
-Videos
+>`blaise@astrolab:~$ ls -1`
+`Desktop`
+`Documents`
+`download`
+`Downloads`
+`gems`
+`history.txt`
+`koinani`
+`mosquitto-repo.gpg.key`
+`Music`
+`ownCloud`
+`Pictures`
+`pisetup`
+`pisetup.tar.gz`
+`Public`
+`raimeister.github.io`
+`Release.key`
+`Systemic.tar`
+`Templates`
+`Videos`
 
