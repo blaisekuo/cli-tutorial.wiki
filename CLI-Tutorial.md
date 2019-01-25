@@ -69,10 +69,10 @@ https://learning.oreilly.com/accounts/login/
 
 These books in particular:
 
-<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/unixnut.jpg width = 300>
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/unixnut.jpg width = 150>
 https://learning.oreilly.com/library/view/unix-in-a/0596100299/
 
-<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/bash.jpg width = 300>
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/bash.jpg width = 150>
 https://learning.oreilly.com/library/view/bash-cookbook/0596526784/
 
 ## Type some commands in the prompt and hit enter
