@@ -108,7 +108,7 @@ and what directory you're in - ~
 
 type in: ~
 
-`blaise@astrolab:~$ ~`
+`blaise@astrolab:~$ ~` \
 `-bash: /home/blaise: Is a directory`
 
 We see that ~ is /home/blaise
