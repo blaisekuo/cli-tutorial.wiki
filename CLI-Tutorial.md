@@ -120,4 +120,39 @@ We see that ~ is /home/blaise
 `ls /`
 
 
-blaise@astrolab:~$ ls -1 /
+>`blaise@astrolab:~$ ls -1 /`
+
+A Unix file system is layed out starting from /, so the above command lists the files and directories at the top of the tree.
+
+The Windows/DOS equivalent is
+
+>`dir c:\`
+
+Some clarification in Unix and Linux.
+
+Unix is an operating system created by AT&T bell labs. Mac OS X is based in the Unix variant BSD, developed at UC Berkeley.
+
+Originally, Unix ran on expensive or not easily obtainable computer architecture. So Linux came around as a port of Unix that ran on x86 based machines. Most personal computers are based on x86 architecture that are easily bought. Servers today that run the internet, databases, "the cloud" are based on clusters of x86 machines and almost all run Linux.
+
+We get the following:
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/lsroot.png width = 600>
+
+There are some important directories found at the top of tree. These come with your Unix or Linux installation.
+
+>`/boot - modules needed to boot` \
+`/bin - unix system commands - short for binaries, executable software` \
+`/dev - addresses for your computer's hardware` \
+`/etc - configuration files for the software on your system` \
+`/home - home directories for users` \
+`/lib - libraries for software` \
+`/lib64 - 64 bit libraries` \
+`/mnt - mount location - pluggin in a usb stick usually shows up here` \
+`/opt - usual location for user installed software` \
+`/proc - no need to look here` \
+`/root - home directory for the superuser` \
+`/sbin - system binaries` \
+`/tmp - temporary directory, typically gets cleared on reboots` \
+`/usr - another location for user installed software` \
+`/var - log file subdirectory usually found here` \
+
