@@ -140,19 +140,19 @@ We get the following:
 
 There are some important directories found at the top of tree. These come with your Unix or Linux installation.
 
->`**/boot** - modules needed to boot` \
-`**/bin** - unix system commands - short for binaries, executable software` \
-`**/dev** - addresses for your computer's hardware` \
-`**/etc** - configuration files for the software on your system` \
-`**/home** - home directories for users` \
-`**/lib** - libraries for software` \
-`**/lib64** - 64 bit libraries` \
-`**/mnt** - mount location - pluggin in a usb stick usually shows up here` \
-`**/opt** - usual location for user installed software` \
-`**/proc** - no need to look here` \
-`**/root** - home directory for the superuser` \
-`**/sbin** - system binaries` \
-`**/tmp** - temporary directory, typically gets cleared on reboots` \
-`**/usr** - another location for user installed software` \
-`**/var** - log file subdirectory usually found here` \
+>`/boot - modules needed to boot` \
+`/bin - unix system commands - short for binaries, executable software` \
+`/dev - addresses for your computer's hardware` \
+`/etc - configuration files for the software on your system` \
+`/home - home directories for users` \
+`/lib - libraries for software` \
+`/lib64 - 64 bit libraries` \
+`/mnt - mount location - pluggin in a usb stick usually shows up here` \
+`/opt - usual location for user installed software` \
+`/proc - no need to look here` \
+`/root - home directory for the superuser` \
+`/sbin - system binaries` \
+`/tmp - temporary directory, typically gets cleared on reboots` \
+`/usr - another location for user installed software` \
+`/var - log file subdirectory usually found here` \
 
