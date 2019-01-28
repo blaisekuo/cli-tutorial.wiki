@@ -170,7 +170,7 @@ There are some important directories found at the top of tree. These come with y
 
 `ls g*` 
 
-* is the wildcard character. This lists all the files in the current directory that start with g
+`*` is the wildcard character. This lists all the files in the current directory that start with g
 
 `ls g<tab> <tab> ` 
 
