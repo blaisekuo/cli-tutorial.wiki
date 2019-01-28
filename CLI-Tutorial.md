@@ -151,8 +151,20 @@ There are some important directories found at the top of tree. These come with y
 `/opt - usual location for user installed software` \
 `/proc - no need to look here` \
 `/root - home directory for the superuser` \
-`/sbin - system binaries` \
+`/sbin - system binaries - things that will royally break your computer if you're not careful` \
 `/tmp - temporary directory, typically gets cleared on reboots` \
 `/usr - another location for user installed software` \
 `/var - log file subdirectory usually found here` \
+
+## Let's look at bin and some special characters
+
+>`cd /bin` \
+
+`ls .` \
+
+`ls ..` \
+
+`ls g*` \
+
+`ls g  <tab> <tab> ` \
 
