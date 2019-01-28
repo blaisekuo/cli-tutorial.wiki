@@ -158,13 +158,43 @@ There are some important directories found at the top of tree. These come with y
 
 ## Let's look at bin and some special characters
 
->`cd /bin` \
+>`cd /bin` 
 
-`ls .` \
+`ls .` 
 
-`ls ..` \
+. refers to the current directory, this lists the contents of bin
 
-`ls g*` \
+`ls ..` 
 
-`ls g  <tab> <tab> ` \
+.. refers to the parent directory, the parent of /bin is / and we get a listing of the top of the tree
+
+`ls g*` 
+
+* is the wildcard character. This lists all the files in the current directory that start with g
+
+`ls g<tab> <tab> ` 
+
+pressing the <tab> key once tries to complete the executable command you're trying to type. If there's more than one possibile command, pressing <tab> twice lists all the options.
+
+## How do you know which files are executable, or writeable?
+
+Check the permissions using the ls command:
+
+>`ls -l`\
+
+>`-rwxr-xr-x 1 root root 215360 Jan 24  2017 grep`
+
+rwx r-x r-x lets you know the permission for 3 different sets of users. The leftmost is the file owner, the first "root" in the line. The middle is the file owner's group, in this line that's the second "root". The right most is everyone on the system.
+
+r, w, x have numeric weights.
+
+>`r - 4`\
+`w - 2`\
+`x - 1`
+
+>`chmod 644 grep`
+
+The above command will make the grep binary not executable, only giving read permissions and write to the file owner. However, as the user blaise, the system looks up whether I have writable permission on the file grep. In this case only the root user has that permission, so the command will fail.
+
+
 
