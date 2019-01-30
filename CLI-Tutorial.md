@@ -203,14 +203,38 @@ The above command will make the grep binary not executable, only giving read per
 
 There's a new option we're using with **ls**.
 
+### help
+
 If you want to quickly see what options are available, many commands have a **--help** option that gives more information on the available options.
 
 >`ls --help`
 
 we see that **-h** is described as:
 
->`  -h, --human-readable       with -l and/or -s, print human readable sizes \
-                               (e.g., 1K 234M 2G)`
+>`  -h, --human-readable       with -l and/or -s, print human readable sizes (e.g., 1K 234M 2G)`
 
+### the pipe - |
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/leadpipe.jpg width = 500>
+
+When running a command such as **ls -lh** the output stream goes to the default output device, in this case the computer screen. But you can use the pipe character **|** to redirect the output elsewhere, such as another command. So:
+
+>`ls -lh | grep grep`
+
+redirects the file listing of ** /bin ** to the grep command. You can string together multiple pipes into multiple commands:
+
+>`ls -lh | grep grep | mail -s "globally search a regular expression and print" blaise@mq.edu.au`
+
+## man
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/man.jpg width = 500>
+
+What does grep do? The **man** command can be used to find out.
+
+>`man grep`
+
+>       grep, egrep, fgrep, rgrep - print lines matching a pattern
+
+So what we accomplished was listing all the files in ** /bin **, redirecting the output to **grep** to only list lines where the "grep" pattern exists.
 
 
