@@ -197,4 +197,20 @@ r, w, x have numeric weights.
 The above command will make the grep binary not executable, only giving read permissions and write to the file owner. However, as the user blaise, the system looks up whether I have writable permission on the file grep. In this case only the root user has that permission, so the command will fail.
 
 
+## Lets use the grep command in another example
+
+>`ls -lh | grep grep`
+
+There's a new option we're using with **ls**.
+
+If you want to quickly see what options are available, many commands have a **--help** option that gives more information on the available options.
+
+>`ls --help`
+
+we see that **-h** is described as:
+
+>`  -h, --human-readable       with -l and/or -s, print human readable sizes \
+                               (e.g., 1K 234M 2G)`
+
+
 
