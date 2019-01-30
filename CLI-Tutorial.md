@@ -215,7 +215,7 @@ we see that **-h** is described as:
 
 ### the pipe - |
 
-<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/leadpipe.jpg width = 500>
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/lead-pipe.jpg width = 500>
 
 When running a command such as **ls -lh** the output stream goes to the default output device, in this case the computer screen. But you can use the pipe character **|** to redirect the output elsewhere, such as another command. So:
 
