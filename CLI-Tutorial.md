@@ -271,3 +271,8 @@ If you want the change to be permanent, go to the home directory and edit one of
 use your favorite editor to view the file .bashrc in your home directory:
 
 >`vi ~/.bashrc`
+
+and modify the line that starts with:
+
+>`export PATH=`
+
