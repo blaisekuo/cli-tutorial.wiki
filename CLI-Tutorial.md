@@ -238,3 +238,36 @@ What does grep do? The **man** command can be used to find out.
 So what we accomplished was listing all the files in ** /bin **, redirecting the output to **grep** to only list lines where the "grep" pattern exists.
 
 
+## PATH, how does the system know where to looks for executable binaries?
+
+use the **env** command to show your session's environment variables
+
+>`env`
+
+Let's clean up the output a little:
+
+>`env | grep -v COLORS`
+
+We are interested in the one for PATH=
+
+This is a variable which you can reference by prefixing it with a **$** in this way:
+
+>`echo $PATH`
+
+Which outputs:
+
+>`/home/blaise/gems/bin:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games`
+
+The system knows to run any commands in one of these directories without you having to type out the whole path.
+
+## What if you want to add a new location to your path?
+
+You can do it for your session, but the changes will get flushed once you close your session.
+
+>`PATH=/tmp:$PATH`
+
+If you want the change to be permanent, go to the home directory and edit one of the hidden files. Hidden files are prefixed by a period.
+
+use your favorite editor to view the file .bashrc in your home directory:
+
+>`vi ~/.bashrc`
