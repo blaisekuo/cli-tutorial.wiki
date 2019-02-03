@@ -276,3 +276,6 @@ and modify the line that starts with:
 
 >`export PATH=`
 
+## Other useful commands
+
+When first login to 
