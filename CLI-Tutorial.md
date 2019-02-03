@@ -308,6 +308,12 @@ If you need to know where the command you're running from is located, use the wh
 
 Now you may want to know what other programs are running on the computer. This command lists processes by user and job number.
 
+or
+
+>`top`
+
+To see what proccesses are eating up cpu and memory in real time.
+
 >`df -h`
 
 To see how much storage for each mounts on your computer
