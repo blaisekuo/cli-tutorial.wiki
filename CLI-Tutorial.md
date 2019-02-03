@@ -284,6 +284,10 @@ When you first log into a system, whether it's a computing cluster, observing wo
 
 returns the name of your computer, sometimes it's not set up correctly.
 
+> `uname -a`
+
+Give your information on your operating system. 
+
 >`pwd`
 
 Tells you what directory you're in. In case it's not printed on the prompt.
