@@ -276,7 +276,7 @@ and modify the line that starts with:
 
 >`export PATH=`
 
-## Other useful commands
+## Other useful commands for status, system 
 
 When you first log into a system, whether it's a computing cluster, observing workstation or a container, you'll want to know a few things.
 
@@ -288,4 +288,27 @@ returns the name of your computer, sometimes it's not set up correctly.
 
 Tells you what directory you're in. In case it's not printed on the prompt.
 
->`
+>`whoami`
+
+Tells you who you are
+
+>`who`
+
+Tells you who else is logged on the machine.
+
+>`which who`
+
+If you need to know where the command you're running from is located, use the which command.
+
+>`ps -ef`
+
+Now you may want to know what other programs are running on the computer. This command lists processes by user and job number.
+
+>`df -h`
+
+To see how much storage for each mounts on your computer
+
+
+
+
+
