@@ -278,4 +278,14 @@ and modify the line that starts with:
 
 ## Other useful commands
 
-When first login to 
+When you first log into a system, whether it's a computing cluster, observing workstation or a container, you'll want to know a few things.
+
+>`hostname`
+
+returns the name of your computer, sometimes it's not set up correctly.
+
+>`pwd`
+
+Tells you what directory you're in. In case it's not printed on the prompt.
+
+>`
