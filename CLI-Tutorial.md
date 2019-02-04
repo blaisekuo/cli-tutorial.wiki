@@ -237,6 +237,14 @@ What does grep do? The **man** command can be used to find out.
 
 So what we accomplished was listing all the files in ** /bin **, redirecting the output to **grep** to only list lines where the "grep" pattern exists.
 
+Another set of important character for redirecting input and output are < > and >> 
+
+Example, we can output the command we ran earlier to a text file:
+
+>`echo "These are grep commands > /tmp/grepcommands.txt` \ 
+`ls -lh | grep grep >> /tmp/grepcommands.txt`
+
+The > symbol overwrites or starts a new file. The >> symbol appends to the end. 
 
 ## PATH, how does the system know where to looks for executable binaries?
 
@@ -312,11 +320,43 @@ or
 
 >`top`
 
-To see what proccesses are eating up cpu and memory in real time.
+To see what processes are eating up cpu and memory in real time.
 
 >`df -h`
 
 To see how much storage for each mounts on your computer
+
+## key combinations
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/konami.jpg width = 300>
+
+Some shortcuts and tricks to make your life easier on the command line.
+
+Bash keeps track of your previous commands. Use "up arrow" key to see previous commands. Keep pressing the key for older commands.
+
+Type:
+
+>`history`
+
+To see a list of your previous commands type.
+
+>`! #id_number`
+
+To jump and run a certain command.
+
+The interrupt signal:
+
+>` <Ctrl>-C`
+
+Has different behaviors. Usually you use it to stop a running program to get your terminal back. You can also use it to abandon a a long command you typed in.
+
+End of transmission:
+
+>`<Ctrl>-D`
+
+Some commands like "at" or "cron", when executed are open for character input, but don't continue or terminate when you press "enter". use <Ctrl>-D instead.
+
+
 
 
 
