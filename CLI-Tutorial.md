@@ -356,9 +356,45 @@ End of transmission:
 
 Some commands like "at" or "cron", when executed are open for character input, but don't continue or terminate when you press "enter". use <Ctrl>-D instead.
 
+>`&`
+
+The ampersand **&** is particularly useful when you're launching a gui and you would like to get your terminal back.
+
+### For linux machines, virtual consoles
+
+There is another combo <Ctrl>+<Alt>+number that lets you access other consoles. 
+
+## Useful commands for managing files on the filesystem or network
+
+>`cp`
+
+>`mv`
+
+>`rsync`
+
+These particular ones are about manipulating files from one location to another and thus take two arguments. First the source, then the destination.
+
+For example:
+
+cp /home/blaise/animalfarm.txt /tmp
+
+This copies the file animalfarm.txt to the /tmp directory.
+
+If you leave out the source directory, the command tries to look for the file animalfarm.txt in the current directory.
+
+## More advanced usage
+
+Since bash is a programming language, you can incorporate things like loops and if else statements in the command line to accomplish tasks
 
 
 
+sed 's/[nN]//g' animalfarm.txt
+
+wget -O - nytimes.com | grep -o 'trump' | wc -l
 
 
+
+awk -F, '{print $2 "\t\t" $6}' hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv | sort -k 2 | less
+
+ for i in `ls`; do mv $i ${i%s}; done
 
