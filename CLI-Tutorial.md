@@ -421,7 +421,9 @@ For data with patterns, awk can be used to parse through the data. We take a loo
 
 >`cd home\blaise\TESS` \
 >`wget https://archive.stsci.edu/hlsps/tess-data-alerts/hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv` \
->`awk -F, '{print $2 "\t\t" $6}' hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv | sort -k 2 | less`
+>`awk -F, '{print $2 "\t\t" $6}' hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv \
+| sort -k 2 \
+| less`
 
 
 wget -O - nytimes.com | grep -o 'trump' | wc -l
