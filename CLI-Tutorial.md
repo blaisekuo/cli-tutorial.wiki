@@ -443,6 +443,8 @@ View the file with the **head** or **tail** command:
 
 >`tail aimalfarm.txt`
 
+Checking fidelity **diff**, **cmp**, **md5sum**
+
 For data with patterns, awk can be used to parse through the data. We take a look at a csv file of TESS target of interests. Rather than typing out the whole filename, use tab completion to fill in the rest of the filename your downloaded:
 
 >`mkdir TESS` \
