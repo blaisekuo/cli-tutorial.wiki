@@ -386,15 +386,43 @@ If you leave out the source directory, the command tries to look for the file an
 
 Since bash is a programming language, you can incorporate things like loops and if else statements in the command line to accomplish tasks
 
+>`cd \home\blaise\grating_fits` \
+` for i in `ls`; do mv $i ${i%s}; done`
 
+This a for loop that changes the fits files in a certain directory from *.fits to *.fit
 
-sed 's/[nN]//g' animalfarm.txt
+## Looking at data, processing files for information sed, awk
+
+**sed** and **awk** are commands for parsing data and patterns
+
+We can look at one of my fits file quickly for a peek at the headers.
+
+Most of the data in the fits file are byte values, but there's the headers are in there in ascii, so we can use the strings command to look for them. We pipe the output to sed to add a new line character so we can easily read the data.
+
+>`strings grating1.fits | sed 's/\//\n/g' -`
+
+No lets say, your boss banned the letter N. 
+
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/Nban.png width = 400>
+
+To compy, we can use **sed** to remove lowercase and uppercase N from literature with sed
+
+>`sed 's/[nN]//g' animalfarm.txt`
+
+Save the censored file to another file.
+
+>`sed 's/[nN]//g' animalfarm.txt > aimalfarm.txt`
+
+View the file with the **head** or **tail** command:
+
+>`tail aimalfarm.txt`
+
+For data with patterns, awk can be used to parse through the data. We take a look at a csv file of TESS target of interests:
+
+>`cd home\blaise\TESS` \
+>`wget https://archive.stsci.edu/hlsps/tess-data-alerts/hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv` \
+>`awk -F, '{print $2 "\t\t" $6}' hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv | sort -k 2 | less`
+
 
 wget -O - nytimes.com | grep -o 'trump' | wc -l
-
-
-
-awk -F, '{print $2 "\t\t" $6}' hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv | sort -k 2 | less
-
- for i in `ls`; do mv $i ${i%s}; done
 
