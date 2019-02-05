@@ -397,21 +397,21 @@ Since bash is a programming language, you can incorporate things like loops and 
 
 This a for loop that changes the fits files in a certain directory from *.fits to *.fit
 
-## Looking at data, processing files for information sed, awk
+## Looking at data, processing files for information: sed, awk
 
 **sed** and **awk** are commands for parsing data and patterns
 
 We can look at one of my fits file quickly for a peek at the headers.
 
-Most of the data in the fits file are byte values, but there's the headers are in there in ascii, so we can use the strings command to look for them. We pipe the output to sed to add a new line character so we can easily read the data.
+Most of the data in the fits file are byte values, but there's headers that are in there in ascii, so we can use the strings command to look for them. We pipe the output to sed to add a new line character so we can easily read the data.
 
 >`strings grating1.fits | sed 's/\//\n/g' -`
 
-No lets say, your boss banned the letter N. 
+Now lets say, your supervisor banned the letter N. 
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/Nban.png width = 550>
 
-To compy, we can use **sed** to remove lowercase and uppercase N from literature with sed
+To comply, we can use **sed** to remove lowercase and uppercase N from literature with sed
 
 >`sed 's/[nN]//g' animalfarm.txt`
 
@@ -431,7 +431,7 @@ For data with patterns, awk can be used to parse through the data. We take a loo
 
 ## Automation at and cron
 
-Sometime people like to do their target releases during the work day, which is inconveniently in the middle of the night in Australia. So you may want to automate the download while you sleep.
+Sometime people like to do their target releases during the work day in the US, which is inconveniently in the middle of the night in Australia. So you may want to automate the download while you sleep.
 
 You can use **at** to run a command or script at a later time.
 
@@ -445,7 +445,7 @@ wget https://archive.stsci.edu/hlsps/tess-data-alerts/hlsp_tess-data-alerts_tess
 
 Then
 
-<Ctrl-D>
+>`<Ctrl-D>`
 
 You can check your queued job that will run 5 hours from now:
 
