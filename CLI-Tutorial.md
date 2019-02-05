@@ -421,10 +421,32 @@ For data with patterns, awk can be used to parse through the data. We take a loo
 
 >`cd home\blaise\TESS` \
 >`wget https://archive.stsci.edu/hlsps/tess-data-alerts/hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv` \
->`awk -F, '{print $2 "\t\t" $6}' hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv \
-| sort -k 2 \
-| less`
+>`awk -F, '{print $2 "\t\t" $6}' hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv | sort -k 2 | less`
 
+## Automation at and cron
 
-wget -O - nytimes.com | grep -o 'trump' | wc -l
+Sometime people like to do their target releases during the work day, which is inconveniently in the middle of the night in Australia. So you may want to automate the download while you sleep.
 
+You can use **at** to run a command or script at a later time.
+
+For example:
+
+>`at now + 5 hours`
+
+Enter the command you want to run:
+
+wget https://archive.stsci.edu/hlsps/tess-data-alerts/hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv
+
+Then
+
+<Ctrl-D>
+
+You can check your queued job that will run 5 hours from now:
+
+>`atq`
+
+If you would like to run the job on a schedule. Say at midnight every night, set up a cronjob.
+
+To see your cron jobs:
+
+>`crontab`
