@@ -398,9 +398,15 @@ Since bash is a programming language, you can incorporate things like loops and 
 
 Download an archive file of the sample directory:
 
-> `wget https://cloudstor.aarnet.edu.au/plus/s/PK5rzIEBe0cCRnz`
+>`wget -o grating_fits.tar.gz https://cloudstor.aarnet.edu.au/plus/s/PK5rzIEBe0cCRnz/download`
 
->`cd \home\blaise\grating_fits` \
+That's the letter O, not the number 0.
+
+We extract the same directory using the tar command:
+
+>tar xvfz grating_fits.tar.gz 
+
+>`cd grating_fits` \
 ` for i in `ls`; do mv $i ${i%s}; done`
 
 This a for loop that changes the fits files in a certain directory from *.fits to *.fit
@@ -409,13 +415,19 @@ This a for loop that changes the fits files in a certain directory from *.fits t
 
 **sed** and **awk** are commands for parsing data and patterns
 
-We can look at one of my fits file quickly for a peek at the headers.
+We can look at one of my fits files for a peek at the headers.
 
 Most of the data in the fits file are byte values, but there's headers that are in there in ascii, so we can use the strings command to look for them. We pipe the output to sed to add a new line character so we can easily read the data.
 
 >`strings grating1.fits | sed 's/\//\n/g' -`
 
-Now lets say, your supervisor banned the letter N. 
+The **strings** command looks for strings in the fits file and pipes the output to **sed**. The - at the end tells **sed** to do it's magic from the input stream. Instead of -, you can also provide a filename. **sed** applied the regular expression, or regex for short:
+
+>`'s/\//\n/g'`
+
+to the file stream. This says search (s) for `/` in the stream and replace it with `\n` and do it for all occurrences (g).
+
+Lets do a simpler exampler. Now lets say, your supervisor banned the letter N. 
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/Nban.png width = 550>
 
@@ -433,7 +445,8 @@ View the file with the **head** or **tail** command:
 
 For data with patterns, awk can be used to parse through the data. We take a look at a csv file of TESS target of interests. Rather than typing out the whole filename, use tab completion to fill in the rest of the filename your downloaded:
 
->`cd home\blaise\TESS` \
+>`mkdir TESS` \
+>`cd TESS` \
 >`wget https://archive.stsci.edu/hlsps/tess-data-alerts/hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv` \
 >`awk -F, '{print $2 "\t\t" $6}' hlsp_tess-data-alerts_tess_phot_alert-summary-s01+s02+s03+s04_tess_v9_spoc.csv | sort -k 2 | less`
 
