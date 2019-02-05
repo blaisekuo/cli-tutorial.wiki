@@ -382,7 +382,11 @@ These particular ones are about manipulating files from one location to another 
 
 For example:
 
-cp /home/blaise/animalfarm.txt /tmp
+Download this book:
+
+>`wget https://raw.githubusercontent.com/blaisekuo/cli-tutorial/master/animalfarm.txt` \
+
+`cp /home/blaise/animalfarm.txt /tmp`
 
 This copies the file animalfarm.txt to the /tmp directory.
 
