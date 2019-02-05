@@ -366,7 +366,7 @@ The ampersand **&** is particularly useful when you're launching a gui and you w
 
 There is another combo 
 
->`<Ctrl>+<Alt>+number`
+>`<Ctrl>+<Alt>+F number`
 
  that lets you access other consoles. 
 
