@@ -180,7 +180,7 @@ pressing the <tab> key once tries to complete the executable command you're tryi
 
 Check the permissions using the ls command:
 
->`ls -l`\
+>`ls -l grep`\
 
 >`-rwxr-xr-x 1 root root 215360 Jan 24  2017 grep`
 
@@ -213,6 +213,8 @@ we see that **-h** is described as:
 
 >`  -h, --human-readable       with -l and/or -s, print human readable sizes (e.g., 1K 234M 2G)`
 
+Note the difference with one - versus two --. Two -- is always followed by a word instead of a letter. Switches and Options usually have a mapping for both.
+
 ### the pipe - |
 
 <img src=https://github.com/blaisekuo/cli-tutorial/blob/master/lead-pipe.jpg width = 300>
@@ -241,7 +243,7 @@ Another set of important character for redirecting input and output are < > and 
 
 Example, we can output the command we ran earlier to a text file:
 
->`echo "These are grep commands > /tmp/grepcommands.txt` \ 
+>`echo "These are grep commands" > /tmp/grepcommands.txt` \ 
 `ls -lh | grep grep >> /tmp/grepcommands.txt`
 
 The > symbol overwrites or starts a new file. The >> symbol appends to the end. 
@@ -354,7 +356,7 @@ End of transmission:
 
 >`<Ctrl>-D`
 
-Some commands like "at" or "cron", when executed are open for character input, but don't continue or terminate when you press "enter". use <Ctrl>-D instead.
+Some commands like "at" or "cron", when executed are open for character input, but don't continue or terminate when you press "enter". use `<Ctrl>-D` instead.
 
 >`&`
 
@@ -362,7 +364,11 @@ The ampersand **&** is particularly useful when you're launching a gui and you w
 
 ### For linux machines, virtual consoles
 
-There is another combo <Ctrl>+<Alt>+number that lets you access other consoles. 
+There is another combo 
+
+>`<Ctrl>+<Alt>+number`
+
+ that lets you access other consoles. 
 
 ## Useful commands for managing files on the filesystem or network
 
