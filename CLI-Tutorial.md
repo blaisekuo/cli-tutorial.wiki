@@ -450,3 +450,9 @@ If you would like to run the job on a schedule. Say at midnight every night, set
 To see your cron jobs:
 
 >`crontab`
+
+## Other useful shell tools
+
+**screen** is particularly useful if you're on a command line system with limited sessions. You can use it to background and forground 
+
+**cluster shell** for commanding nodes in a cluster in parallel.
