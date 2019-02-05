@@ -396,9 +396,9 @@ If you leave out the source directory, the command tries to look for the file an
 
 Since bash is a programming language, you can incorporate things like loops and if else statements in the command line to accomplish tasks
 
-Download the an archive file of the sample directory:
+Download an archive file of the sample directory:
 
-
+> `wget https://cloudstor.aarnet.edu.au/plus/s/PK5rzIEBe0cCRnz`
 
 >`cd \home\blaise\grating_fits` \
 ` for i in `ls`; do mv $i ${i%s}; done`
