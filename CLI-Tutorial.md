@@ -69,11 +69,11 @@ https://learning.oreilly.com/accounts/login/
 
 These books in particular:
 
-<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/unixnut.jpg width = 150>
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/unixnut.jpg width = 250>
 
 https://learning.oreilly.com/library/view/unix-in-a/0596100299/
 
-<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/bash.jpg width = 150>
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/bash.jpg width = 250>
 
 https://learning.oreilly.com/library/view/bash-cookbook/0596526784/
 
@@ -403,7 +403,7 @@ Most of the data in the fits file are byte values, but there's the headers are i
 
 No lets say, your boss banned the letter N. 
 
-<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/Nban.png width = 400>
+<img src=https://github.com/blaisekuo/cli-tutorial/blob/master/Nban.png width = 550>
 
 To compy, we can use **sed** to remove lowercase and uppercase N from literature with sed
 
