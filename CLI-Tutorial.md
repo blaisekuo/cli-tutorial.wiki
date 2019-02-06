@@ -189,7 +189,7 @@ Check the permissions using the ls command:
 
 >`ls -l grep`
 
-This like that is the letter (L), which is an option for long list format.
+This thime that is the letter (L), which is an option for long list format.
 
 >`-rwxr-xr-x 1 root root 215360 Jan 24  2017 grep`
 
