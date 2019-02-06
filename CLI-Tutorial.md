@@ -47,7 +47,7 @@ Why use the command line at all?
 * dependent on keyboard (not idea for tablet users)
 * learning curve is higher
 
-### on most computers, to gain CLI access, use a terminal program
+### To gain CLI access, use a terminal program
 
 * terminal
 * term
