@@ -181,7 +181,7 @@ We use **cd** here another command that stands for change directory.
 
 `ls g<tab> <tab> ` 
 
-pressing the <tab> key once tries to complete the executable command you're trying to type. If there's more than one possibile command, pressing <tab> twice lists all the options.
+pressing the `<tab>` key once tries to complete the executable command you're trying to type. If there's more than one possibile command, pressing `<tab>` twice lists all the options.
 
 ## How do you know which files are executable, or writeable?
 
