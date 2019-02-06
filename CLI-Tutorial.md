@@ -485,3 +485,28 @@ To see your cron jobs:
 **screen** is particularly useful if you're on a command line system with limited sessions. You can use it to background and forground 
 
 **cluster shell** for commanding nodes in a cluster in parallel.
+
+## Learn to use a text editor
+
+**vi**
+
+**emacs**
+
+**nano**
+
+## Administration - modifying your system
+
+Eventually you are going to want to install programs from packages on your system
+
+You'll first need elevated privileges, either with sudo or or knowing the root password.
+
+>`sudo apt-get install ssh` \
+
+or
+
+>`su -` \
+>`apt-get install ssh`
+
+For Debian based **apt-get** for Redhat based **yum**
+
+If you mainly work with python, you can also use **pip** or **conda** in an Anaconda installation.
