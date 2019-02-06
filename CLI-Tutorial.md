@@ -103,12 +103,11 @@ we get:
 
 `blaise@astrolab:~$`
 
-~ is a special character for your home directory
-
 The line basically tells you:
-who you are - bliase
-what your computer you're on - astrolab
-and what directory you're in - ~
+
+who you are - **blaise**
+what your computer you're on - **astrolab**
+and what directory you're in - **~**
 
 type in: ~
 
