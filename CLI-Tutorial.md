@@ -125,6 +125,8 @@ We see that ~ is /home/blaise
 
 >`blaise@astrolab:~$ ls -1 /`
 
+Thats a one (1), not the letter (L)
+
 A Unix file system is layed out starting from /, so the above command lists the files and directories at the top of the tree.
 
 The Windows/DOS equivalent is
