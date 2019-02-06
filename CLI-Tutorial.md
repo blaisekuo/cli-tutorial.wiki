@@ -125,7 +125,7 @@ We see that ~ is /home/blaise
 
 >`blaise@astrolab:~$ ls -1 /`
 
-Thats a one (1), not the letter (L)
+Thats a one (1), not the letter (L). The one (1) tells **ls** to list in one column.
 
 A Unix file system is layed out starting from /, so the above command lists the files and directories at the top of the tree.
 
@@ -187,7 +187,9 @@ pressing the `<tab>` key once tries to complete the executable command you're tr
 
 Check the permissions using the ls command:
 
->`ls -l grep`\
+>`ls -l grep`
+
+This like that is the letter (L), which is an option for long list format.
 
 >`-rwxr-xr-x 1 root root 215360 Jan 24  2017 grep`
 
