@@ -83,7 +83,9 @@ https://learning.oreilly.com/library/view/bash-cookbook/0596526784/
 
 Start the terminal and/or a shell session on a remote machine.
 
-My laptop has Windows 10, but to support some unix tools I like to use, I have Cygwin installed, which lets me use a bash shell and has ports of common unix/linux programs, like openssh.
+My laptop has Windows 10, so to support some unix tools, I have Cygwin installed
+
+It has bash shell and has ports of common unix/linux programs, like openssh.
 
 Get it here:
 
@@ -91,7 +93,7 @@ https://www.cygwin.com/
 
 You can also get an X windows environments from cygwin, i's like Xquartz on a Mac. But it's not my first preference if I need an X session.
 
-We'll use my cygwin and ssh to loginto another machine called astrolab to do the demo on a linux server.
+We'll use my cygwin and ssh to login to another machine called astrolab to do the demo on a linux server.
 
 `ssh blaise@astrolab`
 
