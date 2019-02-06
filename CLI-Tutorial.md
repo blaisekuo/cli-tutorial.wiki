@@ -165,7 +165,7 @@ There are some important directories found at the top of tree. These come with y
 
 >`cd /bin` 
 
-We use *cd* here another command that stands for change directory.
+We use **cd** here another command that stands for change directory.
 
 `ls .` 
 
