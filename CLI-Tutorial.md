@@ -165,6 +165,8 @@ There are some important directories found at the top of tree. These come with y
 
 >`cd /bin` 
 
+We use *cd* here another command that stands for change directory.
+
 `ls .` 
 
 . refers to the current directory, this lists the contents of bin
