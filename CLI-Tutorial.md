@@ -489,6 +489,18 @@ To see your cron jobs:
 
 >`crontab`
 
+## Monitoring in real time
+
+There's two things you can do, depending on whether you're watching a file or using a program.
+
+For files, you can continuously watch the end of a something like a log file with the **tail** and -f option:
+
+>`tail -f /var/log/auth.log`
+
+To monitor with a command, use **watch**
+
+>`watch -d "ls /tmp"
+
 ## Other useful shell tools
 
 **screen** is particularly useful if you're on a command line system with limited sessions. You can use it to background and forground 
