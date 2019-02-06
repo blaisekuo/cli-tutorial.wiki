@@ -54,9 +54,9 @@ Why use the command line at all?
 * xterm
 * secure shell (remote)
 
-## CLI variants
+## Shell variants
 
-The terminal program will run a scripting language such as **Bash **and provides the user a prompt, where commands can be typed in and executed. A scripting language is similar to something like C or Python, but oriented for operating system use.
+The terminal program will run a scripting language such as **Bash** and provides the user a prompt, where commands can be typed in and executed. A scripting language is similar to something like C or Python, but oriented for operating system use.
 
 Other variants: sh, csh, tcsh. Windows has basic, visual basic, and powershell.
 
