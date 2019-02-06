@@ -246,7 +246,7 @@ What does grep do? The **man** command can be used to find out.
 
 >       grep, egrep, fgrep, rgrep - print lines matching a pattern
 
-So what we accomplished was listing all the files in ** /bin **, redirecting the output to **grep** to only list lines where the "grep" pattern exists.
+So what we accomplished was listing all the files in **/bin**, redirecting the output to **grep** to only list lines where the "grep" pattern exists.
 
 Another set of important character for redirecting input and output are < > and >> 
 
