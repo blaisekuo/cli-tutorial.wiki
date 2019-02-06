@@ -418,7 +418,7 @@ We extract the same directory using the tar command:
 >`cd grating_fits` \
 ` for i in `ls`; do mv $i ${i%s}; done`
 
-This a for loop that changes the fits files in a certain directory from *.fits to *.fit
+This is a for loop that changes the fits files in a certain directory from *.fits to *.fit
 
 ## Looking at data, processing files for information: sed, awk
 
