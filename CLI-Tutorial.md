@@ -357,7 +357,7 @@ To jump and run a certain command.
 
 The interrupt signal:
 
->` <Ctrl>-C`
+>`<Ctrl>-C`
 
 Has different behaviors. Usually you use it to stop a running program to get your terminal back. You can also use it to abandon a a long command you typed in.
 
@@ -395,7 +395,7 @@ Download this book:
 
 >`wget https://raw.githubusercontent.com/blaisekuo/cli-tutorial/master/animalfarm.txt` \
 
-`cp /home/blaise/animalfarm.txt /tmp`
+>`cp /home/blaise/animalfarm.txt /tmp`
 
 This copies the file animalfarm.txt to the /tmp directory.
 
@@ -418,7 +418,7 @@ We extract the same directory using the tar command:
 >`cd grating_fits` \
 ` for i in `ls`; do mv $i ${i%s}; done`
 
-Note that there should be a character around the ls called a backtick ``.
+Note that there should be a character around the ls called a backtick ```.
 
 This is a for loop that changes the fits files in a certain directory from *.fits to *.fit
 
