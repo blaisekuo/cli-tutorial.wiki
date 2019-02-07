@@ -416,7 +416,7 @@ We extract the same directory using the tar command:
 >tar xvfz grating_fits.tar.gz 
 
 >`cd grating_fits` \
-` for i in /`ls/`; do mv $i ${i%s}; done`
+` for i in '`'ls'`'; do mv $i ${i%s}; done`
 
 This is a for loop that changes the fits files in a certain directory from *.fits to *.fit
 
