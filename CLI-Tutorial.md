@@ -418,7 +418,7 @@ We extract the same directory using the tar command:
 >`cd grating_fits` \
 ` for i in `ls`; do mv $i ${i%s}; done`
 
-Note that there should be a character around the ls called a backtick `ls`.
+Note that there should be a character around the ls called a backtick `.
 
 This is a for loop that changes the fits files in a certain directory from *.fits to *.fit
 
